@@ -1,4 +1,4 @@
-# 01 — SMB Brute Force & Successful Remote Logon Detection
+# 01 - SMB Brute Force & Successful Remote Logon Detection
 
 ## Incident Overview
 - **Date / Time:** December 19, 2026 | 13:38:33 – 13:39:01 WIB
