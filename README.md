@@ -11,6 +11,6 @@ Hands-on SOC L1 home lab featuring Wazuh SIEM detection, controlled attack simul
 
 ## Scenarios
 
-- [01 — SMB Brute Force & Successful Remote Logon Detection](01-smb-bruteforce-detection)
-- [02 — Custom Wazuh Correlation Rules (Alert Consolidation & Escalation)](02-custom-correlation-rules)
+- [01 - SMB Brute Force & Successful Remote Logon Detection](01-smb-bruteforce-detection)
+- [02 - Custom Wazuh Correlation Rules (Alert Consolidation & Escalation)](02-custom-correlation-rules)
 
